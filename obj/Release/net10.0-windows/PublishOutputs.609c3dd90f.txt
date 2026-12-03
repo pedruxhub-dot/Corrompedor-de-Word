@@ -1,0 +1,7 @@
+C:\Users\PedroHlq\Desktop\CorrompedorDeWord\Build\1.0.0\CorrompedorDeWord.exe
+C:\Users\PedroHlq\Desktop\CorrompedorDeWord\Build\1.0.0\CorrompedorDeWord.dll
+C:\Users\PedroHlq\Desktop\CorrompedorDeWord\Build\1.0.0\CorrompedorDeWord.deps.json
+C:\Users\PedroHlq\Desktop\CorrompedorDeWord\Build\1.0.0\CorrompedorDeWord.runtimeconfig.json
+C:\Users\PedroHlq\Desktop\CorrompedorDeWord\Build\1.0.0\CorrompedorDeWord.pdb
+C:\Users\PedroHlq\Desktop\CorrompedorDeWord\Build\1.0.0\DocumentFormat.OpenXml.dll
+C:\Users\PedroHlq\Desktop\CorrompedorDeWord\Build\1.0.0\DocumentFormat.OpenXml.Framework.dll
