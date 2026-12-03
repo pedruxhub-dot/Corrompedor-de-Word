@@ -1,0 +1,1 @@
+# Corrompedor-de-Word
